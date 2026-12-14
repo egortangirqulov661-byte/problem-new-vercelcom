@@ -1,0 +1,1 @@
+{"name":"problem-new-clicks","private":true,"version":"1.0.0","type":"module","engines":{"node":"24.x"},"dependencies":{"@neondatabase/serverless":"1.2.2"}}
