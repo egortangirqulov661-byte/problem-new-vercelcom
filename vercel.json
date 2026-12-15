@@ -1,7 +1,29 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
-    { "source": "/download", "destination": "/index.html" },
-    { "source": "/download/", "destination": "/index.html" }
+    {
+      "source": "/download",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/download/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/stats",
+      "destination": "/api/stats"
+    },
+    {
+      "source": "/stats/",
+      "destination": "/api/stats"
+    },
+    {
+      "source": "/stats/login",
+      "destination": "/api/stats"
+    },
+    {
+      "source": "/stats/logout",
+      "destination": "/api/stats"
+    }
   ]
 }
